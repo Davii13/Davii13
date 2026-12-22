@@ -22,7 +22,7 @@ Olá! 👋 Sou o <b>Davi Nunes Carvalho</b>, tenho 20 anos, moro em Belo Horizon
 
 - 🏛️ Estagiário de TI na **SECULT** (Secretaria de Cultura e Turismo)
 - 💼 Desenvolvedor Full Stack no projeto **Amavi**
-- 🎓 Cursando o **5º período** de Engenharia de Software na PUC Minas (2024 – 2028)
+- 🎓 Cursando o **6º período** de Engenharia de Software na PUC Minas (2024 – 2028)
 - ☕ Stack principal: **Java + Spring Boot** no back-end, **React / Next.js** no front-end
 - 📖 Lendo agora: **Arquitetura Limpa** e **Fundamentos da Arquitetura de Software**
 - 🌎 Idiomas: Português e Inglês
