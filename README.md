@@ -15,7 +15,7 @@
 ## 👨‍💻 Sobre mim
 
 <div align="justify">
-Olá! 👋 Sou o <b>Davi Nunes Carvalho</b>, tenho 20 anos, moro em Belo Horizonte e sou estudante de <b>Engenharia de Software</b> na <a href="https://www.pucminas.br/" target="_blank">PUC Minas</a>. Sou focado em <b>desenvolvimento back-end</b>, criando APIs, sistemas escaláveis e soluções eficientes, e também atuo no front-end como <b>Full Stack</b>. Meu objetivo é construir aplicações que resolvam problemas reais com código limpo.
+Olá! 👋 Sou o <b>Davi Nunes Carvalho</b>, tenho 21 anos, moro em Belo Horizonte e sou estudante de <b>Engenharia de Software</b> na <a href="https://www.pucminas.br/" target="_blank">PUC Minas</a>. Sou focado em <b>desenvolvimento back-end</b>, criando APIs, sistemas escaláveis e soluções eficientes, e também atuo no front-end como <b>Full Stack</b>. Meu objetivo é construir aplicações que resolvam problemas reais com código limpo.
 </div>
 
 <br>
